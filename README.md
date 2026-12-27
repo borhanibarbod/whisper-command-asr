@@ -9,6 +9,8 @@ I fine-tuned Whisper Large V3 Turbo for [Voice Action Desktop](https://github.co
 | SLURP · spoken commands | 13,078 | 17.67% | **10.39%** | −7.28 pp |
 | EdAcc · conversational speech | 9,228 | **23.46%** | 25.45% | +1.99 pp |
 
+![Word error rate on SLURP and EdAcc for frozen Turbo and Control750](assets/wer.svg)
+
 Lower word error rate (WER) is better. These are the original Voice Action research results. EdAcc uses the project's marker-filtered scoring protocol. [Methods and limitations](docs/study.md) · [Raw totals](examples/results.csv)
 
 ## Score a pair of systems
@@ -45,7 +47,7 @@ Our team used the recognizer in [Voice Action Desktop](https://github.com/Vantag
 
 ![Voice Action Desktop 1.0.3 showing the microphone, typed input and six quick commands](assets/desktop.png)
 
-The screenshot shows the 1.0.3 research interface. The [release inventory](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md) distinguishes the 1.0.5 source from the earlier online installer. The team maintains the full application and its release history.
+The screenshot shows the 1.0.3 research interface. The [release inventory](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md) distinguishes the 1.0.5 source from the earlier online installer. See [Windows releases](https://github.com/Vantage-AILabs/Voice-Action-Desktop/releases) for available downloads. The offline editions use CPU inference in Lite and add Qwen for compatible NVIDIA systems in Full.
 
 ## Credits
 

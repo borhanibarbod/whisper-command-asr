@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whisper-command-asr"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Paired speech recognition evaluation for English commands"
+dependencies = []
+
+[project.optional-dependencies]
+inference = ["faster-whisper==1.2.1", "av==16.0.1"]
+train = ["torch>=2.3", "transformers>=4.47,<5", "peft>=0.14,<0.19", "accelerate>=1,<2", "soundfile>=0.12"]
+export = ["ctranslate2>=4.5,<5", "transformers>=4.47,<5", "torch>=2.3", "peft>=0.14,<0.19", "accelerate>=1,<2"]
+
+[project.scripts]
+command-asr = "command_asr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

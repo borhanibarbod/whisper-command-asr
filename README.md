@@ -47,7 +47,11 @@ Our team used the recognizer in [Voice Action Desktop](https://github.com/Vantag
 
 ![Voice Action Desktop 1.0.3 showing the microphone, typed input and six quick commands](assets/desktop.png)
 
-The screenshot shows the 1.0.3 research interface. The [release inventory](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md) distinguishes the 1.0.5 source from the earlier online installer. See [Windows releases](https://github.com/Vantage-AILabs/Voice-Action-Desktop/releases) for available downloads. The offline editions use CPU inference in Lite and add Qwen for compatible NVIDIA systems in Full.
+The screenshot and demo show the 1.0.3 research interface.
+
+[Watch the 25-second demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md) · [Download MP4](https://github.com/Vantage-AILabs/Voice-Action-Desktop/raw/main/docs/images/voice-action.mp4) · [Windows 1.0.5 release](https://github.com/Vantage-AILabs/Voice-Action-Desktop/releases/tag/windows-v1.0.5-offline)
+
+**Windows x64** — Save [download.py](https://github.com/Vantage-AILabs/Voice-Action-Desktop/releases/download/windows-v1.0.5-offline/download.py) in an empty folder. With Python 3.10 or newer, open a terminal there and run `py download.py Lite` (2.10 GiB, CPU) or `py download.py Full` (10.35 GiB, adds Qwen on compatible NVIDIA systems). The script assembles and verifies one ZIP. [Installation guide](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md)
 
 ## Credits
 

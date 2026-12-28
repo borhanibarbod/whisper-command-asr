@@ -6,6 +6,8 @@ On SLURP, fine-tuning reduced the word error rate from **17.67% to 10.39%**. On 
 
 [Download Control750 (1.51 GiB)](https://github.com/borhanibarbod/whisper-command-asr/releases/download/control750-v1.0.0/Control750-CT2-FP16-9b107311dd8a.zip) · [LoRA adapter (6.46 MiB)](https://github.com/borhanibarbod/whisper-command-asr/releases/download/control750-v1.0.0/best-adapter.zip) · [Model card and checksums](docs/control750.md)
 
+**Want the Windows app instead?** [Download Voice Action Desktop 1.0.5 — Lite or Full](https://github.com/borhanibarbod/whisper-command-asr/releases/tag/windows-v1.0.5-offline). Both editions include Control750.
+
 ## Try it on your computer
 
 Download the Control750 ZIP and extract it to `models/whisper-ct2`. The folder should contain `model.bin`. The ZIP already includes the fine-tuned weights.
@@ -54,6 +56,6 @@ I led the speech recognition work and helped integrate the model into our Window
 
 ![Voice Action Desktop 1.0.3 showing the microphone, typed input and six quick commands](assets/desktop.png)
 
-[Watch the 1.0.3 demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md) · [Windows 1.0.5 release](https://github.com/Vantage-AILabs/Voice-Action-Desktop/releases/tag/windows-v1.0.5-offline) · [Installation guide](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md)
+[Watch the 1.0.3 demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md) · [Download Windows 1.0.5](https://github.com/borhanibarbod/whisper-command-asr/releases/tag/windows-v1.0.5-offline) · [Installation guide](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md)
 
 I built Voice Action Desktop with Amirhossein Beigi and Mansoureh Fahimi. [Team contributions](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/CONTRIBUTORS.md)

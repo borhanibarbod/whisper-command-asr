@@ -50,3 +50,5 @@ fc0f9e57e7ae3c0673fd21221805534c45b8a18a92fbedd78c5371d62b6479d2  best-adapter.z
 ## Credits
 
 I developed the speech recognizer as part of a joint project with Amirhossein Beigi and Mansoureh Fahimi. [Whisper license](https://github.com/openai/whisper/blob/main/LICENSE)
+
+The [repository's MIT license](../LICENSE) applies to its original source code and documentation, not the model downloads. [License scope](../LICENSE_SCOPE.md)

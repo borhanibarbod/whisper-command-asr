@@ -59,3 +59,7 @@ I led the speech recognition work and helped integrate the model into our Window
 [Watch the 1.0.3 demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md) · [Download Windows 1.0.5](https://github.com/borhanibarbod/whisper-command-asr/releases/tag/windows-v1.0.5-offline) · [Installation guide](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/RELEASE_NOTES_1.0.5.md)
 
 I built Voice Action Desktop with Amirhossein Beigi and Mansoureh Fahimi. [Team contributions](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/CONTRIBUTORS.md)
+
+## License
+
+Original code and documentation I own are licensed under [MIT](LICENSE). Models, data and the Windows app retain their own terms. [License scope](LICENSE_SCOPE.md)

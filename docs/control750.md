@@ -4,7 +4,7 @@ Control750 transcribes short English voice commands on local hardware. It is the
 
 ## Which file should I download?
 
-| [Release files](https://github.com/borhanibarbod/whisper-command-asr/releases) | Use |
+| [Release files](https://github.com/borhanibarbod/whisper-command-asr/releases/tag/control750-v1.0.0) | Use |
 | --- | --- |
 | `Control750-CT2-FP16-9b107311dd8a.zip` (1.51 GiB) | Run inference with faster-whisper. Includes the merged model and tokenizer. |
 | `best-adapter.zip` (6.46 MiB) | Inspect or reuse the PEFT adapter with the exact Whisper revision below. No optimizer or training state is included. |
@@ -19,6 +19,15 @@ Use Python 3.11 in a virtual environment. Extract the CT2 archive and put the di
 python -m pip install ".[inference]"
 command-asr transcribe command.wav --model models/whisper-ct2
 ```
+
+To try the two bundled development clips without recording audio, run:
+
+```sh
+command-asr transcribe models/whisper-ct2/fixtures/0.wav --model models/whisper-ct2
+command-asr transcribe models/whisper-ct2/fixtures/1.wav --model models/whisper-ct2
+```
+
+The reference transcripts are in `export-metadata.json`. These clips check the installation and are excluded from any accuracy claim here. If PyAV reports an unexpected `metadata_errors` argument, check that the active environment uses the pinned `av==16.0.1` with `faster-whisper==1.2.1`.
 
 The CLI uses CPU INT8 by default. Add `--device cuda` on a compatible NVIDIA setup for FP16 inference. Running the command prints text and performs no desktop action.
 

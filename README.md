@@ -32,12 +32,16 @@ Use `--corpus EdAcc` for prefiltered conversational transcripts. Output includes
 
 ## Transcribe a recording locally
 
+[Download Control750 for inference (1.51 GiB)](https://github.com/borhanibarbod/whisper-command-asr/releases/download/control750-v1.0.0/Control750-CT2-FP16-9b107311dd8a.zip) · [LoRA adapter (6.46 MiB)](https://github.com/borhanibarbod/whisper-command-asr/releases/download/control750-v1.0.0/best-adapter.zip) · [Model card and checksums](docs/control750.md)
+
+For transcription, download only the CT2 archive. Extract it and point `--model` at the folder containing `model.bin`. For example, if that folder is `models/whisper-ct2`, run:
+
 ```sh
 python -m pip install ".[inference]"
 command-asr transcribe command.wav --model models/whisper-ct2
 ```
 
-Supply a trusted CTranslate2 Whisper directory with model.bin, config.json, tokenizer.json and preprocessor_config.json. The default is CPU INT8. Pass `--device cuda` for CUDA FP16. The CLI returns text and does not execute commands.
+The default is CPU INT8. Pass `--device cuda` for CUDA FP16. The CLI returns text and does not execute commands.
 
 [Train a LoRA adapter and export it](docs/training.md) · [Run the tests](tests/test_commands.py)
 
@@ -55,4 +59,4 @@ The screenshot and demo show the 1.0.3 research interface.
 
 ## Credits
 
-The experiments were part of a joint project with Amirhossein Beigi and Mansoureh Fahimi. See [team contributions](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/CONTRIBUTORS.md) and the [original ASR integration record](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/b7eb071c5f515214d6370e46dac7b552bc60d787). This repository contains code and aggregate results. It does not distribute recordings, trained weights or Windows installers.
+The experiments were part of a joint project with Amirhossein Beigi and Mansoureh Fahimi. See [team contributions](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/CONTRIBUTORS.md) and the [original ASR integration record](https://github.com/Vantage-AILabs/Voice-Action-Desktop/commit/b7eb071c5f515214d6370e46dac7b552bc60d787). [Control750 weights](https://github.com/borhanibarbod/whisper-command-asr/releases/tag/control750-v1.0.0) are distributed separately from the source code. The team maintains the Windows installers. Training recordings are excluded.

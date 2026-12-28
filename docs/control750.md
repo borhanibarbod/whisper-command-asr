@@ -40,7 +40,7 @@ Compare the output of `Get-FileHash -Algorithm SHA256 .\*.zip` in PowerShell or 
 
 ```text
 919c8ee07873dd08aac843d3640af76a7de739020563010b568468f202837a44  Control750-CT2-FP16-9b107311dd8a.zip
-4d50003ea64e7177c1d19adf097f4f1cb6f8bee2fb20da3456973c9c36557a78  best-adapter.zip
+fc0f9e57e7ae3c0673fd21221805534c45b8a18a92fbedd78c5371d62b6479d2  best-adapter.zip
 6047bd996907ca408f4415dee1d1056b9f34a2397958f74d2fec597a6abc7ebe  model.bin
 17bf2702970a6502e99d19d26b1b99554e27ec334e6b274ca8db74899ce87fa9  adapter_model.safetensors
 ```
